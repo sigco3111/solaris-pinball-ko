@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>SOLARIS N°4 — Horological Studio Pinball · Gemini 4 Neon × Nano Banana 3</title>
+  <title>SOLARIS N°4 — 호롤로지컬 스튜디오 핀볼 · Gemini 4 Neon × Nano Banana 3</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2318120c' stroke='%23e5c687' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff4769'/%3E%3C/svg%3E" />
   <meta name="description" content="100% photorealistic 1930s Art-Deco horological pinball built from 17 pixel-locked Nano Banana 3 studio photographs. Features live photographic light-masking, pixel-locked opening Sun-Iris boss, 24k gold 5-ball Supernova, Explode 3D layers, and a draggable live 480Hz X-Ray physics laser." />
   <style>
@@ -645,30 +645,30 @@
       <div class="m-btns">
         <button class="m-btn" id="m-explode">3D</button>
         <button class="m-btn" id="m-xray">X-Ray</button>
-        <button class="m-btn" id="m-multi">5× Gold</button>
-        <button class="m-btn" id="m-reset">Reset</button>
+        <button class="m-btn" id="m-multi">5× 골드</button>
+        <button class="m-btn" id="m-reset">리셋</button>
       </div>
     </div>
 
     <!-- 5-STRATUM GPU-COMPOSITED PHOTOREALISTIC PINBALL CABINET -->
     <div class="cabinet-stage" id="cabinet-stage">
       <div class="layer-plane layer-chassis">
-        <span class="stratum-tag">01 · MAHOGANY CHASSIS</span>
+        <span class="stratum-tag">01 · 마호가니 섀시</span>
       </div>
       <div class="layer-plane layer-wood">
         <canvas id="cv-wood"></canvas>
-        <span class="stratum-tag">02 · WALNUT LIGHTMAP</span>
+        <span class="stratum-tag">02 · 월넛 라이트맵</span>
       </div>
       <div class="layer-plane layer-mech">
         <canvas id="cv-mech" aria-label="SOLARIS N°4 playable horological pinball machine"></canvas>
-        <span class="stratum-tag">03 · 480HZ MECHANICS</span>
+        <span class="stratum-tag">03 · 480HZ 메커닉스</span>
       </div>
       <div class="layer-plane layer-sky">
         <canvas id="cv-sky"></canvas>
-        <span class="stratum-tag">04 · 3D BRASS SKY-RAMP</span>
+        <span class="stratum-tag">04 · 3D 브라스 스카이램프</span>
       </div>
       <div class="layer-plane layer-glass" id="layer-glass">
-        <span class="stratum-tag">05 · STUDIO GLASS</span>
+        <span class="stratum-tag">05 · 스튜디오 글래스</span>
       </div>
     </div>
 
@@ -677,13 +677,13 @@
       <div class="marquee-box">
         <img id="marquee-off" alt="SOLARIS Art-Deco stained-glass backglass marquee" />
         <img id="marquee-on" alt="" aria-hidden="true" />
-        <div class="marquee-sub">17 NANO BANANA 3 ASSETS · 480HZ</div>
+        <div class="marquee-sub">나노 바나나 3 애셋 17종 · 480HZ</div>
       </div>
 
       <div class="nixie-panel">
         <div class="nixie-header">
-          <span class="nixie-label">Score</span>
-          <span class="nixie-state" id="mode-banner">AUTO-PLAY · PRESS KEY</span>
+          <span class="nixie-label">점수</span>
+          <span class="nixie-state" id="mode-banner">자동 플레이 · 아무 키나 누르세요</span>
         </div>
         <div class="nixie-bank" id="nixie-bank">
           <div class="nixie-tube"><span class="nixie-digit dim">0</span></div>
@@ -693,90 +693,90 @@
           <div class="nixie-tube"><span class="nixie-digit dim">0</span></div>
           <div class="nixie-tube"><span class="nixie-digit">0</span></div>
         </div>
-        <div class="dmd-ticker" id="dmd-ticker">CRACK THE SUN-IRIS VAULT · SHOOT SKY-RAMP!</div>
+        <div class="dmd-ticker" id="dmd-ticker">선아이리스 볼트를 열어라 · 스카이램프를 노려라!</div>
         <div class="meta-strip">
-          <div class="meta-cell"><span class="meta-k">Ball</span><span class="meta-v" id="val-ball">1 / 3</span></div>
-          <div class="meta-cell"><span class="meta-k">Mult</span><span class="meta-v amber" id="val-mult">1×</span></div>
-          <div class="meta-cell"><span class="meta-k">High</span><span class="meta-v cyan" id="val-high">000000</span></div>
+          <div class="meta-cell"><span class="meta-k">볼</span><span class="meta-v" id="val-ball">1 / 3</span></div>
+          <div class="meta-cell"><span class="meta-k">배율</span><span class="meta-v amber" id="val-mult">1×</span></div>
+          <div class="meta-cell"><span class="meta-k">최고</span><span class="meta-v cyan" id="val-high">000000</span></div>
         </div>
       </div>
 
       <div class="iris-panel">
         <div class="iris-row">
-          <span class="iris-lbl">Sun-Iris Vault</span>
-          <span class="iris-sub" id="iris-sub">0 / 3 SEALS · HIT CENTER IRIS</span>
+          <span class="iris-lbl">선아이리스 볼트</span>
+          <span class="iris-sub" id="iris-sub">0 / 3 봉인 · 중앙 아이리스를 맞히세요</span>
         </div>
         <div class="iris-cells" id="iris-cells">
           <div class="i-cell"></div><div class="i-cell"></div><div class="i-cell"></div>
         </div>
         <div class="iris-row" style="margin-top:2px;">
-          <span class="iris-lbl" style="color:#7ef8ff;">Magna-Pulse</span>
-          <span class="iris-sub" id="magna-sub">READY · SPACE IN PLAY</span>
+          <span class="iris-lbl" style="color:#7ef8ff;">마그나 펄스</span>
+          <span class="iris-sub" id="magna-sub">준비 완료 · 플레이 중 스페이스</span>
         </div>
         <div class="magna-bar"><div class="magna-fill" id="magna-fill"></div></div>
       </div>
 
       <div class="mood-strip" role="group" aria-label="Studio lighting mood">
-        <button class="mood-btn active" id="mood-deco" data-mood="deco">Parlor Gold</button>
-        <button class="mood-btn" id="mood-neon" data-mood="neon">Midnight Neon</button>
-        <button class="mood-btn" id="mood-eclipse" data-mood="eclipse">Eclipse</button>
+        <button class="mood-btn active" id="mood-deco" data-mood="deco">팔러 골드</button>
+        <button class="mood-btn" id="mood-neon" data-mood="neon">미드나잇 네온</button>
+        <button class="mood-btn" id="mood-eclipse" data-mood="eclipse">이클립스</button>
       </div>
 
       <div class="control-grid">
-        <button class="ctl-btn" id="btn-explode" title="Explode live cabinet into 5 3D studio layers (E)">
+        <button class="ctl-btn" id="btn-explode" title="캐비닛을 5개의 3D 스튜디오 레이어로 분해 (E)">
           <span class="ctl-left">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
-            <span id="explode-lbl">Explode 3D</span>
+            <span id="explode-lbl">3D 분해</span>
           </span>
           <span class="kbd">E</span>
         </button>
 
-        <button class="ctl-btn" id="btn-xray" title="Cycle X-Ray Physics: Split Laser -> Full -> Off (X)">
+        <button class="ctl-btn" id="btn-xray" title="X-Ray 물리 전환: 분할 레이저 -> 전체 -> 끄기 (X)">
           <span class="ctl-left">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="3"/></svg>
-            <span id="xray-lbl">X-Ray · Off</span>
+            <span id="xray-lbl">X-Ray · 끄기</span>
           </span>
           <span class="kbd">X</span>
         </button>
 
-        <button class="ctl-btn" id="btn-multi" title="Unleash 5-Ball 24k Gold & Chrome Supernova (B)">
+        <button class="ctl-btn" id="btn-multi" title="5볼 24k 골드·크롬 슈퍼노바 발동 (B)">
           <span class="ctl-left">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3"/></svg>
-            <span>Supernova 5×</span>
+            <span>슈퍼노바 5×</span>
           </span>
           <span class="kbd">B</span>
         </button>
 
-        <button class="ctl-btn is-amber" id="btn-auto" title="Toggle AI Demo (P)">
+        <button class="ctl-btn is-amber" id="btn-auto" title="AI 데모 전환 (P)">
           <span class="ctl-left">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-            <span>Auto-Play</span>
+            <span>자동 플레이</span>
           </span>
           <span class="kbd">P</span>
         </button>
 
-        <button class="ctl-btn" id="btn-audio" title="Toggle Mechanical &amp; Harp Web Audio (S)">
+        <button class="ctl-btn" id="btn-audio" title="기계음·하프 웹 오디오 전환 (S)">
           <span class="ctl-left">
             <svg id="icon-audio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-            <span>Sound</span>
+            <span>사운드</span>
           </span>
           <span class="kbd">S</span>
         </button>
 
-        <button class="ctl-btn" id="btn-reset" title="Fresh Game (R)">
+        <button class="ctl-btn" id="btn-reset" title="새 게임 (R)">
           <span class="ctl-left">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
-            <span>New Game</span>
+            <span>새 게임</span>
           </span>
           <span class="kbd">R</span>
         </button>
       </div>
 
       <div class="keys-card">
-        <div class="key-row"><span>Flippers</span><span class="kbd">← / →</span></div>
-        <div class="key-row"><span>Launch / Pulse</span><span class="kbd">Space</span></div>
-        <div class="key-row"><span>Nudge / Mood</span><span class="kbd">↑ / T</span></div>
-        <div class="key-row"><span>Explode / X-Ray</span><span class="kbd">E / X</span></div>
+        <div class="key-row"><span>플리퍼</span><span class="kbd">← / →</span></div>
+        <div class="key-row"><span>발사 / 펄스</span><span class="kbd">Space</span></div>
+        <div class="key-row"><span>너지 / 무드</span><span class="kbd">↑ / T</span></div>
+        <div class="key-row"><span>분해 / X-Ray</span><span class="kbd">E / X</span></div>
       </div>
     </aside>
   </div>
@@ -1252,8 +1252,8 @@
       game.magnaCharge = 0.0; game.magnaWave = 1.0;
       audio.playMagna(); addShake(4.0);
       spawnRing(sunIris.x, sunIris.y, 28, 280, '#42e3ea');
-      setTicker('MAGNA-PULSE FIRED · GRAVITY DEFLECT!', 'cyan');
-      pushPopup(sunIris.x, sunIris.y - 46, 'MAGNA-PULSE!', '#6ef4fb', 1.25, true);
+      setTicker('마그나 펄스 발사 · 중력 반사!', 'cyan');
+      pushPopup(sunIris.x, sunIris.y - 46, '마그나 펄스!', '#6ef4fb', 1.25, true);
       for (const b of live) {
         const dx = sunIris.x - b.x, dy = (sunIris.y - 80) - b.y, d = Math.hypot(dx, dy) || 1;
         if (d < 340) {
@@ -1274,7 +1274,7 @@
       sunIris.capturedBall = null; sunIris.holdTimer = 0;
       game.balls = [createBall(478, 735, 0, 0, false)];
       game.plunger.power = 0; game.plunger.pulling = false;
-      setTicker(`SKILL SHOT: TOP '${rollovers[game.skillShotIdx].letter}' · CRACK SUN-IRIS!`);
+      setTicker(`스킬 샷: 상단 '${rollovers[game.skillShotIdx].letter}' · 선아이리스를 열어라!`);
     }
 
     function resetGame(keepAuto = false) {
@@ -1310,8 +1310,8 @@
         game.tilted = true;
         flippers.left.pressed = flippers.right.pressed = flippers.upper.pressed = false;
         audio.playFanfare([293.66, 233.08, 174.61]);
-        setTicker('TILT! · FLIPPERS LOCKED THIS BALL', 'red');
-        pushPopup(242, 460, 'TILT!', '#ff6242', 1.8, true);
+        setTicker('틸트! · 이번 볼은 플리퍼 잠김', 'red');
+        pushPopup(242, 460, '틸트!', '#ff6242', 1.8, true);
         updateUI();
         return;
       }
@@ -1321,8 +1321,8 @@
           b.vy += dy * 175;
         }
       }
-      setTicker(game.tiltWarnings === 2 ? 'DANGER · ONE MORE NUDGE = TILT!' : 'TABLE NUDGED', game.tiltWarnings === 2 ? 'red' : '');
-      pushPopup(242, 625, game.tiltWarnings === 2 ? 'DANGER!' : 'NUDGE', game.tiltWarnings === 2 ? '#ff6242' : '#f0d496', 1.0, false);
+      setTicker(game.tiltWarnings === 2 ? 'DANGER · ONE MORE NUDGE = TILT!' : '테이블 너지', game.tiltWarnings === 2 ? 'red' : '');
+      pushPopup(242, 625, game.tiltWarnings === 2 ? '위험!' : '너지', game.tiltWarnings === 2 ? '#ff6242' : '#f0d496', 1.0, false);
     }
 
     // =========================================================================
@@ -1358,12 +1358,12 @@
       if (game.exploded) {
         game.targetTiltX = 22;
         game.targetTiltY = -28;
-        setTicker('EXPLODE 3D · 5 LIVE STUDIO STRATA!', 'cyan');
+        setTicker('3D 분해 · 5개 라이브 스튜디오 레이어!', 'cyan');
         audio.playFanfare([523.25, 783.99, 1046.5]);
       } else {
         game.targetTiltX = 0;
         game.targetTiltY = 0;
-        setTicker('CABINET ASSEMBLED · LIVE 480HZ PLAY');
+        setTicker('캐비닛 조립 완료 · 라이브 480HZ 플레이');
         audio.playChime(659.25, 0.3, 0.07);
       }
       updateUI();
@@ -1374,23 +1374,23 @@
       game.xrayTarget = game.xrayMode === 0 ? 0 : game.xrayMode === 1 ? 0.50 : 1.0;
       audio.playChime(game.xrayMode === 0 ? 659.25 : game.xrayMode === 1 ? 987.77 : 1318.51, 0.32, 0.07);
       if (game.xrayMode === 1) setTicker('X-RAY LASER · DRAG CYAN BAR UP/DOWN!', 'cyan');
-      else if (game.xrayMode === 2) setTicker('FULL 480HZ X-RAY SCHEMATIC ACTIVE', 'cyan');
+      else if (game.xrayMode === 2) setTicker('480HZ X-RAY 설계도 전체 표시 중', 'cyan');
       updateUI();
     }
 
     function updateUI() {
-      valBall.textContent = game.gameOver ? 'OVER' : `${game.ballNum} / ${game.maxBalls}`;
+      valBall.textContent = game.gameOver ? '끝' : `${game.ballNum} / ${game.maxBalls}`;
       valMult.textContent = game.supernovaTimer > 0 ? `${game.mult * 2}×` : `${game.mult}×`;
       valHigh.textContent = String(Math.min(999999, game.highScore)).padStart(6, '0');
 
       const isSup = game.supernovaTimer > 0;
       modeBanner.className = 'nixie-state';
-      if (game.tilted) { modeBanner.textContent = 'TILT · LOCKED'; modeBanner.classList.add('red'); }
-      else if (isSup) { modeBanner.textContent = `SUPERNOVA · ${Math.ceil(game.supernovaTimer)}S`; modeBanner.classList.add('ruby'); }
-      else if (game.balls.length > 1) { modeBanner.textContent = `MULTIBALL · ${game.balls.length} BALLS`; modeBanner.classList.add('cyan'); }
-      else if (game.gameOver) { modeBanner.textContent = 'GAME OVER · SPACE'; }
-      else if (game.autoPlay) { modeBanner.textContent = 'AUTO-PLAY · PRESS KEY'; }
-      else { modeBanner.textContent = 'LIVE PLAY · 480HZ'; }
+      if (game.tilted) { modeBanner.textContent = '틸트 · 조작 잠김'; modeBanner.classList.add('red'); }
+      else if (isSup) { modeBanner.textContent = `슈퍼노바 · ${Math.ceil(game.supernovaTimer)}초`; modeBanner.classList.add('ruby'); }
+      else if (game.balls.length > 1) { modeBanner.textContent = `멀티볼 · 공 ${game.balls.length}개`; modeBanner.classList.add('cyan'); }
+      else if (game.gameOver) { modeBanner.textContent = '게임 오버 · 스페이스'; }
+      else if (game.autoPlay) { modeBanner.textContent = '자동 플레이 · 아무 키나 누르세요'; }
+      else { modeBanner.textContent = '라이브 플레이 · 480HZ'; }
 
       const isOpen = sunIris.sealsBroken >= 3;
       irisCells.forEach((c, idx) => {
@@ -1398,16 +1398,16 @@
         c.classList.toggle('open', isOpen);
       });
       irisSub.textContent = isSup
-        ? `SUPERNOVA · ${Math.ceil(game.supernovaTimer)}S · 2×`
-        : isOpen ? 'IRIS OPEN · SHOOT CORE!' : `${sunIris.sealsBroken} / 3 SEALS · HIT IRIS`;
+        ? `슈퍼노바 · ${Math.ceil(game.supernovaTimer)}초 · 2×`
+        : isOpen ? '아이리스 개방 · 코어를 노려라!' : `봉인 ${sunIris.sealsBroken} / 3 · 아이리스를 맞히세요`;
 
       magnaFill.style.width = `${Math.round(game.magnaCharge * 100)}%`;
-      magnaSub.textContent = game.magnaCharge >= 0.99 ? 'READY · SPACE IN PLAY' : `${Math.round(game.magnaCharge * 100)}% CHARGING`;
+      magnaSub.textContent = game.magnaCharge >= 0.99 ? '준비 완료 · 플레이 중 스페이스' : `충전 중 ${Math.round(game.magnaCharge * 100)}%`;
 
       btnExplode.classList.toggle('is-cyan', game.exploded);
-      explodeLbl.textContent = game.exploded ? 'Assemble 3D' : 'Explode 3D';
+      explodeLbl.textContent = game.exploded ? '3D 조립' : '3D 분해';
       btnXray.classList.toggle('is-cyan', game.xrayMode > 0);
-      xrayLbl.textContent = game.xrayMode === 0 ? 'X-Ray · Off' : game.xrayMode === 1 ? 'X-Ray · Drag' : 'X-Ray · Full';
+      xrayLbl.textContent = game.xrayMode === 0 ? 'X-Ray · 끄기' : game.xrayMode === 1 ? 'X-Ray · 드래그' : 'X-Ray · 전체';
       btnMulti.classList.toggle('is-ruby', isSup || game.balls.length > 1);
       btnAuto.classList.toggle('is-amber', game.autoPlay);
       btnAudio.classList.toggle('is-amber', audio.enabled);
@@ -1628,8 +1628,8 @@
         pushPopup(242, 430, '8× HOT STREAK!', '#42e3ea', 1.4, true);
       } else if (game.combo > 0 && game.combo % 12 === 0) {
         addScore(3000, 242, 430, '#ff6c8a');
-        setTicker(`${game.combo}× UNSTOPPABLE · +3,000!`, 'ruby');
-        pushPopup(242, 430, `${game.combo}× UNSTOPPABLE!`, '#ff6c8a', 1.5, true);
+        setTicker(`${game.combo}× 언스터퍼블 · +3,000!`, 'ruby');
+        pushPopup(242, 430, `${game.combo}× 언스터퍼블!`, '#ff6c8a', 1.5, true);
       }
     }
 
@@ -1714,8 +1714,8 @@
             const pts = 2000 * Math.min(4, skyRamp.combo);
             addScore(pts, 102, 250, '#6ef4fb'); advanceCombo(102, 250);
             spawnRing(64, 268, 12, 66, '#42e3ea');
-            setTicker(skyRamp.combo > 1 ? `SKY-RAMP ${skyRamp.combo}× · +${pts}!` : `3D SKY-RAMP LOOP · +${pts}!`, 'cyan');
-            pushPopup(242, 400, skyRamp.combo > 1 ? `SKY RAMP ${skyRamp.combo}×!` : 'SKY RAMP!', '#6ef4fb', 1.45, true);
+            setTicker(skyRamp.combo > 1 ? `스카이램프 ${skyRamp.combo}× · +${pts}!` : `3D 스카이램프 루프 · +${pts}!`, 'cyan');
+            pushPopup(242, 400, skyRamp.combo > 1 ? `스카이램프 ${skyRamp.combo}×!` : '스카이램프!', '#6ef4fb', 1.45, true);
             continue;
           }
 
@@ -1744,7 +1744,7 @@
               b.vx = nx*420 + (Math.random()-0.5)*140; b.vy = -Math.max(540, Math.abs(b.vy)*1.15);
               centerPost.flash = 1.0; audio.playChime(987.77, 0.28, 0.12);
               spawnSparks(centerPost.x, centerPost.y, '#42e3ea', 14, 240);
-              pushPopup(242, 692, 'POST SAVE!', '#6ef4fb', 1.1, false);
+              pushPopup(242, 692, '포스트 세이브!', '#6ef4fb', 1.1, false);
             }
           }
 
@@ -1754,8 +1754,8 @@
             audio.playFlipper(true); addScore(750, 74, 620, '#ffbe5c');
             spawnSparks(kickback.x, kickback.y, '#ffbe5c', 16, 260);
             spawnRing(kickback.x, kickback.y, 10, 56, '#ffbe5c');
-            addShake(3.2); setTicker('KICKBACK SAVE! · STRAIGHT FOR SKY-RAMP!');
-            pushPopup(110, 580, 'KICKBACK!', '#ffd996', 1.2, false);
+            addShake(3.2); setTicker('킥백 세이브! · 스카이램프로 직행!');
+            pushPopup(110, 580, '킥백!', '#ffd996', 1.2, false);
           }
 
           // Solaris Vault Saucer
@@ -1768,12 +1768,12 @@
                 addScore(10000, vault.x - 40, vault.y, '#ff5c7c');
                 audio.playFanfare([783.99, 1046.5, 1318.51, 1567.98]);
                 setTicker('SUPER JACKPOT! · +10,000 × MULT!', 'ruby');
-                pushPopup(242, 430, 'SUPER JACKPOT!', '#ff5c7c', 1.6, true);
+                pushPopup(242, 430, '슈퍼 잭팟!', '#ff5c7c', 1.6, true);
               } else {
                 addScore(2000, vault.x - 36, vault.y, '#42e3ea');
                 audio.playChime(1174.66, 0.45, 0.13);
                 setTicker('SOLARIS VAULT LOCKED · +2,000', 'cyan');
-                pushPopup(vault.x - 42, vault.y - 14, 'VAULT LOCK!', '#42e3ea', 1.2, false);
+                pushPopup(vault.x - 42, vault.y - 14, '볼트 잠금!', '#42e3ea', 1.2, false);
               }
               advanceCombo(vault.x - 20, vault.y);
               continue;
@@ -1795,11 +1795,11 @@
                 spawnSparks(b.x, b.y, '#ffbe5c', 20, 310);
                 spawnRing(sunIris.x, sunIris.y, 24, 96, '#ffbe5c');
                 if (sunIris.sealsBroken >= 3) {
-                  setTicker('SUN-IRIS OPEN · SHOOT CORE FOR SUPERNOVA!', 'ruby');
-                  pushPopup(242, 430, 'SUN-IRIS OPEN!', '#ffd37d', 1.6, true);
+                  setTicker('선아이리스 개방 · 슈퍼노바를 위해 코어를 노려라!', 'ruby');
+                  pushPopup(242, 430, '선아이리스 개방!', '#ffd37d', 1.6, true);
                 } else {
-                  setTicker(`SUN-IRIS SEAL ${sunIris.sealsBroken}/3 CRACKED!`, 'cyan');
-                  pushPopup(sunIris.x, sunIris.y - 38, `SEAL ${sunIris.sealsBroken}/3!`, '#ffd37d', 1.2, false);
+                  setTicker(`선아이리스 봉인 ${sunIris.sealsBroken}/3 해제!`, 'cyan');
+                  pushPopup(sunIris.x, sunIris.y - 38, `봉인 ${sunIris.sealsBroken}/3!`, '#ffd37d', 1.2, false);
                 }
                 updateUI();
               } else if (game.supernovaTimer <= 0) {
@@ -1807,8 +1807,8 @@
                 b.captured = true; b.vx = 0; b.vy = 0;
                 sunIris.capturedBall = b; sunIris.holdTimer = 0.72; sunIris.flash = 1.0;
                 pulseMarquee(1.0); addShake(5.5); audio.playMagna();
-                setTicker('SUN-IRIS CORE CAPTURED · IGNITING SUPERNOVA!', 'ruby');
-                pushPopup(sunIris.x, sunIris.y - 42, 'IGNITING!', '#ffbe5c', 0.85, true);
+                setTicker('선아이리스 코어 포획 · 슈퍼노바 점화!', 'ruby');
+                pushPopup(sunIris.x, sunIris.y - 42, '점화!', '#ffbe5c', 0.85, true);
                 continue;
               }
             }
@@ -1878,7 +1878,7 @@
               if (dropTargets.every(t => t.down)) {
                 addScore(3000, 140, 390, '#ff5c7c');
                 if (sunIris.sealsBroken < 3) sunIris.sealsBroken++;
-                setTicker('TARGETS CLEARED · SUN-IRIS SEAL CRACKED!', 'cyan');
+                setTicker('타깃 제거 · 선아이리스 봉인 해제!', 'cyan');
                 setTimeout(() => { for (const t of dropTargets) t.down = false; }, 1100);
                 updateUI();
               }
@@ -1896,7 +1896,7 @@
                   audio.playFanfare([783.99, 1046.5, 1318.51]);
                   spawnRing(ro.x, ro.y, 12, 64, '#42e3ea');
                   setTicker('SKILL SHOT NAILED! · +2,500', 'cyan');
-                  pushPopup(242, 176, 'SKILL SHOT!', '#6ef4fb', 1.5, true);
+                  pushPopup(242, 176, '스킬 샷!', '#6ef4fb', 1.5, true);
                 } else { audio.playChime(1046.5, 0.3, 0.08); addScore(350, ro.x, ro.y - 10, '#ffe3a8'); }
               } else { audio.playChime(1046.5, 0.3, 0.08); addScore(350, ro.x, ro.y - 10, '#ffe3a8'); }
 
@@ -1905,8 +1905,8 @@
                 kickback.armed = true; centerPost.timer = Math.max(centerPost.timer, 10.0);
                 addScore(2500, 242, 150, '#42e3ea');
                 audio.playFanfare([659.25, 783.99, 1046.5, 1318.51]);
-                setTicker(`N-E-O-N COMPLETE · ${game.mult}× & SAVE POST UP!`, 'cyan');
-                pushPopup(242, 190, `${game.mult}× BONUS!`, '#ffd996', 1.5, true);
+                setTicker(`N-E-O-N 완성 · ${game.mult}× & 세이브 포스트 설치!`, 'cyan');
+                pushPopup(242, 190, `${game.mult}× 보너스!`, '#ffd996', 1.5, true);
                 setTimeout(() => { for (const r of rollovers) r.lit = false; }, 650);
                 updateUI();
               }
@@ -1965,15 +1965,15 @@
           if (game.ballSaveTimer > 0 && !game.tilted && game.balls.length === 1) {
             b.x = 478; b.y = 735; b.vx = 0; b.vy = 0; b.inPlunger = true;
             game.ballSaveTimer = 0; launchPlunger(0.88);
-            setTicker('BALL SAVED! · AUTO-RELAUNCHED', 'cyan');
-            pushPopup(242, 600, 'BALL SAVED!', '#6ef4fb', 1.4, true);
+            setTicker('공 구함! · 자동 재발사', 'cyan');
+            pushPopup(242, 600, '공 구함!', '#6ef4fb', 1.4, true);
             audio.playFanfare([659.25, 880, 1046.5]);
           } else {
             game.balls.splice(i, 1);
             if (game.balls.length === 0) {
               if (game.autoPlay) resetGame(true);
               else if (game.ballNum < game.maxBalls) { game.ballNum++; game.mult = 1; game.combo = 0; prepNewBall(); updateUI(); }
-              else { game.gameOver = true; setTicker('GAME OVER · SPACE OR TAP TO PLAY'); updateUI(); }
+              else { game.gameOver = true; setTicker('게임 오버 · 스페이스 또는 탭으로 플레이'); updateUI(); }
             } else updateUI();
           }
         }
@@ -2437,7 +2437,7 @@
         ctxS.beginPath(); rampSamples.forEach((p, i) => i === 0 ? ctxS.moveTo(p.x, p.y) : ctxS.lineTo(p.x, p.y)); ctxS.stroke();
         ctxS.setLineDash([]);
         ctxS.fillStyle = '#7ef8ff'; ctxS.font = '600 8.5px ui-monospace, monospace'; ctxS.textAlign = 'left';
-        ctxS.fillText('3D SKY-RAMP SPLINE (Z=0..1)', 140, 66);
+        ctxS.fillText('3D 스카이램프 스플라인 (Z=0..1)', 140, 66);
 
         for (const wl of walls) {
           ctxS.strokeStyle = wl.kind === 'slingshot' ? '#ff7d54' : 'rgba(66,227,234,0.72)';
@@ -2448,7 +2448,7 @@
         ctxS.strokeStyle = '#ffd37d'; ctxS.lineWidth = 1.5; ctxS.setLineDash([4, 3]);
         ctxS.beginPath(); ctxS.arc(sunIris.x, sunIris.y, sunIris.r, 0, Math.PI*2); ctxS.stroke(); ctxS.setLineDash([]);
         ctxS.fillStyle = '#ffd37d'; ctxS.textAlign = 'center';
-        ctxS.fillText(`SUN-IRIS · ${sunIris.sealsBroken}/3 SEALS`, sunIris.x, sunIris.y - sunIris.r - 6);
+        ctxS.fillText(`선아이리스 · 봉인 ${sunIris.sealsBroken}/3`, sunIris.x, sunIris.y - sunIris.r - 6);
 
         for (const bm of bumpers) {
           const col = bm.color === 'ruby' ? '#ff5c7c' : bm.color === 'cyan' ? '#42e3ea' : '#ffbe5c';
@@ -2478,7 +2478,7 @@
             ctxS.lineTo(ex - Math.cos(ang - 0.45)*8, ey - Math.sin(ang - 0.45)*8);
             ctxS.lineTo(ex - Math.cos(ang + 0.45)*8, ey - Math.sin(ang + 0.45)*8);
             ctxS.closePath(); ctxS.fill();
-            const lbl = b.onRamp ? 'Z-RAMP' : `${Math.round(spd)} px/s`;
+            const lbl = b.onRamp ? 'Z-램프' : `${Math.round(spd)} px/s`;
             ctxS.font = '600 9px ui-monospace, monospace';
             const tw = ctxS.measureText(lbl).width;
             const lx = Math.min(W - tw - 12, Math.max(8, ex + 6)), ly = Math.min(H - 12, Math.max(42, ey));
@@ -2493,7 +2493,7 @@
         ctxS.fillStyle = 'rgba(4, 16, 22, 0.92)'; ctxS.fillRect(16, 12, W - 32, 22);
         ctxS.strokeStyle = 'rgba(66, 227, 234, 0.55)'; ctxS.strokeRect(16, 12, W - 32, 22);
         ctxS.fillStyle = '#8efaff'; ctxS.font = '600 9.2px ui-monospace, monospace'; ctxS.textAlign = 'left';
-        ctxS.fillText(`X-RAY PHYSICS · 480HZ · BALLS:${game.balls.length} · PEAK:${Math.round(game.telemetry.peakSpeed)}px/s · HITS/S:${game.telemetry.collisionsSec}`, 24, 26);
+        ctxS.fillText(`X-RAY 물리 · 480HZ · 공:${game.balls.length} · 최고:${Math.round(game.telemetry.peakSpeed)}px/s · 초당 충돌:${game.telemetry.collisionsSec}`, 24, 26);
         ctxS.restore();
 
         if (game.xrayPos > 0.02 && game.xrayPos < 0.98) {
@@ -2506,7 +2506,7 @@
             ctxS.fillStyle = 'rgba(4, 18, 24, 0.96)'; ctxS.strokeStyle = '#7ef8ff'; ctxS.lineWidth = 1.4;
             ctxS.beginPath(); ctxS.roundRect(W*0.5 - 68, cutY - 11.5, 136, 23, 11.5); ctxS.fill(); ctxS.stroke();
             ctxS.fillStyle = '#e8ffff'; ctxS.font = '700 8.5px ui-monospace, monospace'; ctxS.textAlign = 'center'; ctxS.textBaseline = 'middle';
-            ctxS.fillText('↕ DRAG X-RAY LASER', W*0.5, cutY + 0.5);
+            ctxS.fillText('↕ X-RAY 레이저 드래그', W*0.5, cutY + 0.5);
           }
           ctxS.restore();
         }
@@ -2521,14 +2521,14 @@
         ctxS.beginPath(); ctxS.roundRect(cx, cy, cw, ch, 12); ctxS.fill(); ctxS.stroke();
         ctxS.textAlign = 'center';
         ctxS.fillStyle = game.newHighBeaten ? '#42e3ea' : '#e5c687'; ctxS.font = '700 11px ui-monospace, monospace';
-        ctxS.fillText(game.newHighBeaten ? 'NEW HIGH SCORE!' : 'SOLARIS N°4 · FINAL SCORE', W*0.5, cy + 36);
+        ctxS.fillText(game.newHighBeaten ? '새 최고 점수!' : 'SOLARIS N°4 · FINAL SCORE', W*0.5, cy + 36);
         ctxS.fillStyle = '#ffa23e'; ctxS.font = '700 42px ui-monospace, monospace';
         ctxS.fillText(String(game.score).padStart(6, '0'), W*0.5, cy + 90);
         ctxS.fillStyle = 'rgba(246,239,228,0.68)'; ctxS.font = '600 11px ui-monospace, monospace';
-        ctxS.fillText(`HIGH SCORE · ${String(game.highScore).padStart(6, '0')}`, W*0.5, cy + 122);
+        ctxS.fillText(`최고 점수 · ${String(game.highScore).padStart(6, '0')}`, W*0.5, cy + 122);
         ctxS.fillStyle = 'rgba(229,198,135,0.18)'; ctxS.strokeStyle = 'rgba(229,198,135,0.65)';
         ctxS.beginPath(); ctxS.roundRect(W*0.5 - 88, cy + 140, 176, 32, 6); ctxS.fill(); ctxS.stroke();
-        ctxS.fillStyle = '#fff5e2'; ctxS.fillText('TAP OR SPACE TO PLAY', W*0.5, cy + 160);
+        ctxS.fillStyle = '#fff5e2'; ctxS.fillText('탭 또는 스페이스로 플레이', W*0.5, cy + 160);
         ctxS.restore();
       }
     }
@@ -2594,7 +2594,7 @@
         const ps = Math.ceil(game.supernovaTimer);
         game.supernovaTimer = Math.max(0, game.supernovaTimer - dt);
         if (Math.ceil(game.supernovaTimer) !== ps) {
-          if (game.supernovaTimer === 0) { sunIris.sealsBroken = 0; setTicker('SUPERNOVA COMPLETE · RE-CRACK SUN-IRIS!'); }
+          if (game.supernovaTimer === 0) { sunIris.sealsBroken = 0; setTicker('슈퍼노바 완료 · 선아이리스를 다시 열어라!'); }
           updateUI();
         }
       }
